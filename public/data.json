@@ -1,0 +1,11 @@
+[
+    {"id":1, "occupancy":10},
+    {"id":2, "occupancy":25},
+    {"id":3, "occupancy":40},
+    { "id": 4, "occupancy": 65 },
+    { "id": 5, "occupancy": 90 },
+    { "id": 6, "occupancy": 15 },
+    { "id": 7, "occupancy": 5 },
+    { "id": 8, "occupancy": 55 },
+    { "id": 9, "occupancy": 75 }
+]
